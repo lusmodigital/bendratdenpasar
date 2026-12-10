@@ -1,0 +1,11 @@
+url,rel,score,verdict,failing
+/,index.html,86,WORTHY,sitemap;meta_description;structured_data
+/about/,about/index.html,82,WORTHY,sitemap;word_count;meta_description;structured_data
+/category/uncategorized/,category/uncategorized/index.html,70,NOT-INDEXABLE,canonical;sitemap;click_depth;meta_description;structured_data
+/cdn-cgi/l/email-protection/,cdn-cgi/l/email-protection/index.html,60,NOT-INDEXABLE,robots_meta;canonical;sitemap;word_count;meta_description;structured_data
+/contact-2/,contact-2/index.html,82,WORTHY,sitemap;word_count;meta_description;structured_data
+/kawat-bendrat-denpasar-barat,kawat-bendrat-denpasar-barat.html,57,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;title;meta_description;structured_data
+/kawat-bendrat-denpasar-selatan,kawat-bendrat-denpasar-selatan.html,57,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;title;meta_description;structured_data
+/kawat-bendrat-denpasar-timur,kawat-bendrat-denpasar-timur.html,57,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;title;meta_description;structured_data
+/kawat-bendrat-denpasar-utara,kawat-bendrat-denpasar-utara.html,57,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;title;meta_description;structured_data
+/services/,services/index.html,86,WORTHY,sitemap;meta_description;structured_data
